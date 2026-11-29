@@ -75,4 +75,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .market-back:hover{background:transparent;transform:none;text-decoration:none;color:#292727}.market-back:hover svg{transform:translateX(-3px)}.market-back span{border-bottom:1px solid transparent}.market-back:hover span{border-color:#b99b52}
 .brand-link{display:block;text-decoration:none;border-radius:12px;transition:transform .2s}.brand-link:hover{transform:translateY(-2px)}.brand-link img{display:block;width:100%;height:auto}.success-logo.brand-link img{width:min(68%,240px);margin:auto}
 .market-primary{position:relative;justify-content:center;gap:10px;border:1px solid #e6b939;border-radius:16px;box-shadow:0 3px 0 #e6b939;background:#ffcf48;min-height:52px;padding:12px 44px}.market-primary svg{position:absolute;right:16px;width:21px;height:21px}.market-primary span:last-child{margin:0}.market-primary:hover{background:#ffda68}.again-button{border-radius:16px;min-height:48px}
+
+/* Soft cream capsule navigation */
+.market-header{border-bottom:0;padding-bottom:0}
+.market-back{background:#fff9e9;border:1px solid #eee3c8;border-radius:999px;padding:7px 15px 7px 9px;gap:8px;box-shadow:none}
+.market-back svg{width:26px;height:26px;padding:5px;background:#f7edcf;border-radius:50%}
+.market-back:hover{background:#fff3d7}.market-back:hover span{border-color:transparent}
+.market-primary{background:#fff0bd;border:1px solid #e9d9a5;border-radius:999px;box-shadow:0 2px 0 #e9d9a566}
+.market-primary:hover{background:#ffe8a3}.again-button{border-radius:999px}
 </style>
