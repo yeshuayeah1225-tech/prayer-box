@@ -123,6 +123,6 @@ main>.welcome-copy{width:100%;max-width:520px;padding-inline:clamp(4px,2vw,16px)
 
 .welcome-copy p{line-height:1.9;text-wrap:pretty}.welcome-copy .welcome-emphasis{font-size:clamp(14px,3.8vw,16px)}@media(max-width:600px){main>.welcome-copy{padding-inline:0}.welcome-copy p{font-size:clamp(14px,3.8vw,15px);margin-bottom:18px;line-height:1.9}.welcome-copy .welcome-emphasis{margin-top:22px}}
 
-.submission-fields .privacy{font-size:13px;line-height:1.65;margin:6px 0 10px;text-align:left;text-wrap:pretty;word-break:normal;line-break:strict}.submission-fields .privacy a{display:inline;margin-top:0;white-space:normal}
+.submission-fields .privacy{display:block;width:100%;max-width:none;min-width:0;justify-self:stretch;font-size:13px;line-height:1.65;margin:6px 0 10px;padding:0;text-align:left;white-space:normal;text-wrap:wrap;word-break:normal;line-break:auto;overflow-wrap:normal}.submission-fields .privacy a{display:inline;margin-top:0;white-space:normal}
 </style>
 
